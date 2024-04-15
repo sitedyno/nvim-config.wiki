@@ -70,6 +70,8 @@ I'm torn at the moment on mnemonics for the key maps. Listing options here for f
 - Make
 - Merge
 - Open
+- Pull
+- Push
 - Read
 - Remove
 - Retrieve
