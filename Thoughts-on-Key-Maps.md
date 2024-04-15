@@ -46,6 +46,7 @@ I'm torn at the moment on mnemonics for the key maps. Listing options here for f
 - Add
 - Append
 - Begin
+- Browse
 - Change
 - Clone
 - Close
