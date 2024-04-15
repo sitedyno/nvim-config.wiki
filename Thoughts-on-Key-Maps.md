@@ -10,7 +10,7 @@ Sources:
 
 The r/vim thread mentions several possibilities: `space`, `comma ,`, `semi-colon ;`, `g`, `backslash \`. There were more mentioned but the others didn't interest me.
 
-I like the idea of using three keys to `namespace` key maps: `space`, `comma` and `backslash` from [here](https://old.reddit.com/r/vim/comments/hy3yma/what_is_the_best_leader_key/fzdrjsy/).
+I like the idea of using three keys to `namespace` key maps: `space`, `comma` and `backslash` from [here](https://old.reddit.com/r/vim/comments/hy3yma/what_is_the_best_leader_key/fzdrjsy/). Colon `:` is sort of an option as well if you use custom commands with short names, though the commands/maps won't be available in which-key.nvim.
 
 With the use of `clever-f.vim` or `flit.nvim`, `comma` becomes available without compromise.
 
