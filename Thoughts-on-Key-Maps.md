@@ -57,6 +57,7 @@ I'm torn at the moment on mnemonics for the key maps. Listing options here for f
 - Delete
 - Edit
 - Enable
+- Explore
 - Extract
 - Fetch
 - Find
