@@ -84,6 +84,8 @@ I'm torn at the moment on mnemonics for the key maps. Listing options here for f
 - Invert
 - Invoke
 - Join
+- Kick
+- Kill
 - Lint
 - List
 - Make
