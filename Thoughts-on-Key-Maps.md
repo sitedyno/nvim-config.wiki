@@ -68,6 +68,19 @@ I'm torn at the moment on mnemonics for the key maps. Listing options here for f
 - Go to
 - Grep
 - Hide
+- Identify
+- Ignore
+- Import
+- Include
+- Increase
+- Indent
+- Init
+- Inject
+- Insert
+- Inspect
+- Install
+- Invert
+- Invoke
 - Join
 - Lint
 - List
