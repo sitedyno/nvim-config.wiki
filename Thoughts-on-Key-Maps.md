@@ -90,6 +90,16 @@ I'm torn at the moment on mnemonics for the key maps. Listing options here for f
 - List
 - Make
 - Merge
+- Navigate
+- Negate
+- Nest
+- Nip
+- Notarize
+- Note
+- Notify
+- Nudge
+- Nullify
+- Number
 - Open
 - Overwrite
 - Paste
