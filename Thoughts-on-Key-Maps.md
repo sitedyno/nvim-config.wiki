@@ -152,4 +152,11 @@ I'm torn at the moment on mnemonics for the key maps. Listing options here for f
 - Wire
 - Wrap
 - Write
+- Xerox
 - Yank
+- Yell
+- Yield
+- Zap
+- Zero
+- Zip
+- Zoom
