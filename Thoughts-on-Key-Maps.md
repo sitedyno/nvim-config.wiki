@@ -37,7 +37,9 @@ I'm torn at the moment on mnemonics for the key maps. Listing options here for f
 `comma` & `backslash`:
 
 - only keys to describe action ex: `,sc` for `Show Commands` for `:Telescope commands`
+- same as above but using caps: `,Sc` for `Show Commands` for `:Telescope commands`
 - first key of plugin name + additional keys to describe action ex: `\tcs` for `:Telescope commands` & `\tch` for `:Telescope command_history`
+- same as above but using caps: `\Tcs` for `:Telescope commands` & `\Tch` for `:Telescope command_history`
 
 ### Possible Verbs
 
