@@ -123,6 +123,7 @@ I'm torn at the moment on mnemonics for the key maps. Listing options here for f
 - Start
 - Stash
 - Store
+- Surround
 - Tag
 - Tail
 - Tar
@@ -143,4 +144,12 @@ I'm torn at the moment on mnemonics for the key maps. Listing options here for f
 - Truncate
 - Update
 - View
+- Wake
+- Walk
+- Warn
+- Watch
+- Wipe
+- Wire
+- Wrap
+- Write
 - Yank
